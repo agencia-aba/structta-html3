@@ -1,0 +1,13 @@
+.git
+.github
+.env
+wrangler.jsonc
+wrangler.toml
+*.psd
+*.ai
+*.fig
+*.zip
+*.sql
+*.bak
+*.map
+node_modules
